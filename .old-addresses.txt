@@ -27,3 +27,4 @@
 /faq/
 /privacy.html
 /blog/dreading-christmas-with-family-how-to-cope-with-anxiety-and-set-boundaries.html
+/services/
